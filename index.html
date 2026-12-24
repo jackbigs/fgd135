@@ -172,7 +172,7 @@
   <section class="plate">
     <div class="bsky-head">
       <h2 class="eyebrow">From Bluesky</h2>
-      <a href="https://bsky.app/profile/jackbigs.bsky.social" target="_blank" rel="noopener">@jackbigs.bsky.social</a>
+      <a href="https://bsky.app/profile/mattvino.bsky.social" target="_blank" rel="noopener">@mattvino.bsky.social</a>
     </div>
     <div class="bsky-feed" id="bskyFeed">
       <div class="bsky-loading">Loading posts…</div>
@@ -185,7 +185,7 @@
     <p style="max-width:620px;margin:0 auto">If something you read here struck a chord — or a nerve — the best way to reach me is email. I read everything and reply when I have something useful to say.</p>
     <div class="contact-links">
       <div><span class="eyebrow">Email</span><a href="mailto:guytao@proton.me">guytao@proton.me</a></div>
-      <div><span class="eyebrow">Bluesky</span><a href="https://bsky.app/profile/jackbigs.bsky.social" target="_blank" rel="noopener">@jackbigs.bsky.social</a></div>
+      <div><span class="eyebrow">Bluesky</span><a href="https://bsky.app/profile/mattvino.bsky.social" target="_blank" rel="noopener">@mattvino.bsky.social</a></div>
     </div>
   </section>
 
@@ -224,17 +224,17 @@
 async function fetchBluesky() {
   const feed = document.getElementById('bskyFeed');
   try {
-    const res = await fetch('https://public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed?actor=jackbigs.bsky.social&limit=12&filter=posts_and_author_threads');
+    const res = await fetch('https://public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed?actor=mattvino.bsky.social&limit=12&filter=posts_and_author_threads');
     if (!res.ok) throw new Error('API error');
     const data = await res.json();
     const posts = (data.feed || []).filter(f => !f.post.record.reply).slice(0, 5);
-    if (!posts.length) { feed.innerHTML = '<div class="bsky-error">No posts found.</div>'; return; }
+    if (!posts.length) { feed.innerHTML = '<div class="bsky-error">No posts yet.</div>'; return; }
     feed.innerHTML = posts.map(f => {
       const post = f.post;
       const text = post.record.text || '';
       const uri = post.uri;
       const rkey = uri.split('/').pop();
-      const url = `https://bsky.app/profile/jackbigs.bsky.social/post/${rkey}`;
+      const url = `https://bsky.app/profile/mattvino.bsky.social/post/${rkey}`;
       const likes = post.likeCount || 0;
       const ago = timeAgo(post.indexedAt);
       const escaped = text.replace(/</g,'&lt;').replace(/>/g,'&gt;');
@@ -247,7 +247,7 @@ async function fetchBluesky() {
       </a>`;
     }).join('');
   } catch(e) {
-    feed.innerHTML = '<div class="bsky-error">Posts could not load. <a href="https://bsky.app/profile/jackbigs.bsky.social">Read them on Bluesky →</a></div>';
+    feed.innerHTML = '<div class="bsky-error">Posts could not load. <a href="https://bsky.app/profile/mattvino.bsky.social">Read them on Bluesky →</a></div>';
   }
 }
 
