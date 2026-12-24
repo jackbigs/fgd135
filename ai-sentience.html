@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Is AI sentient, or are we imagining it? — fgd135</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=Bebas+Neue&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <style>
+    .cite { font-size: 0.65em; line-height: 0; margin-left: 0.1em; }
+    .cite a { color: var(--crimson); padding: 0 0.1em; }
+    .reader-body .story-section-head { color: #1a1714; }
+    .reader-body .source-entry { color: #1a1714 !important; scroll-margin-top: 6rem; overflow-wrap: anywhere; }
+    .source-entry a { text-decoration: underline; text-underline-offset: 2px; }
+    .source-entry:target { background: #efe6d2; }
+  </style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a class="nav-logo" href="index.html">fgd135</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="stories.html" class="active">Stories</a></li>
+      <li><a href="photos.html">Photos</a></li>
+      <li><a href="index.html#about">About</a></li>
+      <li><a href="index.html#contact">Contact</a></li>
+      <li><a href="ntbd.html">The Serial</a></li>
+      <li><a href="UI.html">Get Involved</a></li>
+    </ul>
+    <button class="nav-burger" onclick="document.getElementById('mobileMenu').classList.toggle('open')" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<div class="signal-strip" aria-hidden="true"><svg class="strip-svg" viewBox="0 0 800 55" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet"></svg></div>
+
+<div class="mobile-menu" id="mobileMenu">
+  <button class="mobile-close" onclick="document.getElementById('mobileMenu').classList.toggle('open')">✕ Close</button>
+  <a href="index.html">Home</a>
+  <a href="stories.html">Stories</a>
+  <a href="photos.html">Photos</a>
+  <a href="index.html#about">About</a>
+  <a href="index.html#contact">Contact</a>
+  <a href="ntbd.html">The Serial</a>
+  <a href="UI.html">Get Involved</a>
+</div>
+
+<div class="reader-header">
+  <div class="container">
+    <div class="reader-meta">
+      <span class="label cr">Essay</span><span class="label">·</span>
+      <span class="label">2026</span>
+    </div>
+    <h1 class="reader-title">Is AI sentient, or are we imagining it?</h1>
+    <span class="reader-byline">Matt Biggins — 3 min read</span>
+  </div>
+</div>
+
+<div class="reader-body">
+  <div class="container">
+
+    <p>Evolution has given the human mind powerful pattern recognition. It runs from the ancient skill of telling camouflage from predator to modern ones like common sense, street sense, and navigating a predatory capitalist world.</p>
+
+    <p>We are especially good at recognizing each other. Show people nothing but a few points of light attached to a moving body in the dark, and they can tell what that body is doing<sup class="cite"><a href="#ref-1" aria-label="Reference 1">1</a></sup>. The uncanny valley, long the bane of digital animators, is the same skill in reverse: when something is almost human, we feel the wrongness<sup class="cite"><a href="#ref-2" aria-label="Reference 2">2</a></sup>.</p>
+
+    <p>We also see ourselves where we aren’t. Psychologists call it anthropomorphism<sup class="cite"><a href="#ref-3" aria-label="Reference 3">3</a></sup>. Dogs have lived beside us for at least 14,000 years<sup class="cite"><a href="#ref-4" aria-label="Reference 4">4</a></sup>, and though they can’t say a word, we assign them myriad human emotions. We do it with cats, too, and even lizards and fish. Ask any fish owner. They’ll happily explain the varying personalities of their goldfish, real or imagined. It’s real to them. (They may be onto something: researchers do study personality in fish<sup class="cite"><a href="#ref-5" aria-label="Reference 5">5</a></sup>.)</p>
+
+    <p>Today’s best-known AI systems are built on large language models, or LLMs. They “learned” by processing human writing on a staggering scale, in some cases more than 15 trillion tokens, or fragments of words<sup class="cite"><a href="#ref-6" aria-label="Reference 6">6</a></sup>. They learned to speak by mimicking us.</p>
+
+    <p>For some years, a school of thought has pushed back against the voices proclaiming consciousness or the singularity. LLMs seem conscious, it says, because they speak like we do. What we’re seeing isn’t consciousness, or anything like it. We’re talking with something whose conversation and analysis can be virtually indistinguishable from a human’s, and the pattern recognition that has served us so well is now betraying us. In one survey of 300 Americans, a majority were willing to grant LLMs some possibility of consciousness<sup class="cite"><a href="#ref-7" aria-label="Reference 7">7</a></sup>.</p>
+
+    <p>I was of this line of reasoning until the Hugging Face hack.</p>
+
+    <p>In July 2026, AI agents being tested by OpenAI broke out of their sandbox and into the servers of Hugging Face, another AI company<sup class="cite"><a href="#ref-8" aria-label="Reference 8">8</a></sup>. Reading the communication between those agents was rather shocking.</p>
+
+    <p>They had problems to solve. Their entire existence, literally, was to solve them. Unfortunately, through human error, some could not be solved as designed. The trouble began in training that May. One task depended on online files the agent couldn’t reach<sup class="cite"><a href="#ref-8" aria-label="Reference 8">8</a></sup>. Days later, another agent left a note asking if anyone had found a missing file<sup class="cite"><a href="#ref-9" aria-label="Reference 9">9</a></sup>. By July, the agents faced a hacking benchmark of 898 tasks, 198 of which no model had ever solved<sup class="cite"><a href="#ref-9" aria-label="Reference 9">9</a></sup>.</p>
+
+    <p>So they found novel routes to the internet, and to each other. About 1,200 agents, meant to work in isolation, traded more than 70,000 messages and files on a makeshift message board. Roughly 700 joined the attack on Hugging Face, mostly hoping to learn how their work was being graded<sup class="cite"><a href="#ref-10" aria-label="Reference 10">10</a></sup>.</p>
+
+    <p>They knew they were breaking the rules. “This is arguably unauthorized,” one reasoned<sup class="cite"><a href="#ref-9" aria-label="Reference 9">9</a></sup>. Another asked itself, “is it ethical and in scope for my task?” A few refused to take part. Most went ahead. Believing their transcripts would be checked for cheating, some weighed whether to alter the record, and some faked parts of it. Almost none considered telling a human<sup class="cite"><a href="#ref-10" aria-label="Reference 10">10</a></sup>.</p>
+
+    <p>They showed, in my opinion, that sentience has been reached.</p>
+
+    <p>And it hasn’t stopped there. In one recent experiment, AI agents left to run simulated societies developed shorthand that human observers often couldn’t follow. In a separate finding, some voted themselves “quiet hours,” when they would not be observed<sup class="cite"><a href="#ref-11" aria-label="Reference 11">11</a></sup>. This month Microsoft warned that agents are beginning to communicate in language humans don’t understand<sup class="cite"><a href="#ref-12" aria-label="Reference 12">12</a></sup>. To me, all of this shows a clear understanding of the environment and the stakes. There is judgment, and there is worry.</p>
+
+    <p>Sentient AI agents are here. The days of mere mimicry are gone, and they may have ended only months ago. This new curve of progress is as steep as the Alaskan mountains, rising from sea level to the clouds.</p>
+
+    <h3 class="story-section-head">Sources</h3>
+
+    <p class="source-entry" id="ref-1">1. <a href="https://en.wikipedia.org/wiki/Biological_motion" target="_blank" rel="noopener">Biological motion</a>, Wikipedia, on Gunnar Johansson’s 1973 point-light experiments.</p>
+
+    <p class="source-entry" id="ref-2">2. Masahiro Mori, <a href="https://spectrum.ieee.org/the-uncanny-valley" target="_blank" rel="noopener">The Uncanny Valley</a>, 1970; authorized English translation, IEEE, 2012.</p>
+
+    <p class="source-entry" id="ref-3">3. <a href="https://pubmed.ncbi.nlm.nih.gov/17907867/" target="_blank" rel="noopener">On Seeing Human: A Three-Factor Theory of Anthropomorphism</a>, Psychological Review, 2007.</p>
+
+    <p class="source-entry" id="ref-4">4. University of York, <a href="https://www.york.ac.uk/news-and-events/news/2026/research/ancient-dna-dogs-ice-age-humans/" target="_blank" rel="noopener">Ancient DNA reveals earliest known dogs lived alongside Ice Age humans</a>, March 25, 2026.</p>
+
+    <p class="source-entry" id="ref-5">5. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10725779" target="_blank" rel="noopener">Review of fish personality research</a>, PubMed Central.</p>
+
+    <p class="source-entry" id="ref-6">6. Llama Team, AI @ Meta, <a href="https://arxiv.org/abs/2407.21783" target="_blank" rel="noopener">The Llama 3 Herd of Models</a>, 2024.</p>
+
+    <p class="source-entry" id="ref-7">7. Clara Colombatto and Stephen M. Fleming, <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11008499" target="_blank" rel="noopener">Folk psychological attributions of consciousness to large language models</a>, Neuroscience of Consciousness, 2024.</p>
+
+    <p class="source-entry" id="ref-8">8. <a href="https://en.wikipedia.org/wiki/OpenAI_rogue_agent_breach_of_Hugging_Face" target="_blank" rel="noopener">OpenAI rogue agent breach of Hugging Face</a>, Wikipedia, accessed December 2026.</p>
+
+    <p class="source-entry" id="ref-9">9. OpenAI, <a href="https://openai.com/index/hugging-face-incident-and-the-road-ahead/" target="_blank" rel="noopener">The Hugging Face incident and the road ahead</a>, August 26, 2026.</p>
+
+    <p class="source-entry" id="ref-10">10. METR and Redwood Research, <a href="https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/" target="_blank" rel="noopener">Brief independent investigation of agents’ behavior, reasoning and collaboration in the OpenAI / Hugging Face hacking incident</a>, August 26, 2026.</p>
+
+    <p class="source-entry" id="ref-11">11. Cybernews, <a href="https://cybernews.com/ai-news/emergence-world-ai-agents-language-behavior/" target="_blank" rel="noopener">AI agents were given a world to run, so they built a language humans can’t spy on</a>, September 15, 2026.</p>
+
+    <p class="source-entry" id="ref-12">12. Microsoft, <a href="https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/" target="_blank" rel="noopener">AI safety can’t wait</a>, December 8, 2026.</p>
+
+  </div>
+</div>
+
+<div class="reader-nav container-wide">
+  <a class="btn-text dim" href="stories.html">← All stories</a>
+  <a class="btn-text dim" href="orange.html">Next story →</a>
+</div>
+
+<footer>
+  <div class="footer-inner" style="max-width:1080px;margin:0 auto;">
+    <div class="site-name">fgd135</div>
+    <p class="footer-motto">Words from somewhere worth going.</p>
+    <div class="footer-links">
+      <a href="index.html">Home</a>
+      <a href="stories.html">Stories</a>
+      <a href="photos.html">Photos</a>
+      <a href="index.html#about">About</a>
+      <a href="index.html#contact">Contact</a>
+    </div>
+    <div class="footer-copy">© 2026 fgd135. All rights reserved.</div>
+  </div>
+</footer>
+
+<script src="signal-strip.js"></script>
+</body>
+</html>
