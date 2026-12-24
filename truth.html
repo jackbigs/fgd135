@@ -6,43 +6,43 @@
   <title>Truth to Power — fgd135</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=Bebas+Neue&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&family=Newsreader:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
   <link rel="icon" href="favicon.svg" type="image/svg+xml" />
 </head>
 <body>
 
-<nav>
+<nav class="site-nav" aria-label="Main">
   <div class="nav-inner">
-    <a class="nav-logo" href="index.html">fgd135</a>
     <ul class="nav-links">
-      <li><a href="index.html">Home</a></li>
-      <li><a href="stories.html" class="active">Stories</a></li>
+      <li><a href="stories.html" aria-current="page">Stories</a></li>
       <li><a href="photos.html">Photos</a></li>
+      <li><a href="ntbd.html">The Serial</a></li>
+    </ul>
+    <a class="nav-logo" id="navLogo" href="index.html">FGD135</a>
+    <ul class="nav-links">
       <li><a href="index.html#about">About</a></li>
       <li><a href="index.html#contact">Contact</a></li>
-      <li><a href="ntbd.html">The Serial</a></li>
       <li><a href="UI.html">Get Involved</a></li>
     </ul>
-    <button class="nav-burger" onclick="document.getElementById('mobileMenu').classList.toggle('open')" aria-label="Menu">
-      <span></span><span></span><span></span>
-    </button>
+    <button class="nav-burger" aria-expanded="false" aria-controls="mobileMenu">Menu</button>
   </div>
 </nav>
 
 <div class="signal-strip" aria-hidden="true"><svg class="strip-svg" viewBox="0 0 800 55" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet"></svg></div>
 
 <div class="mobile-menu" id="mobileMenu">
-  <button class="mobile-close" onclick="document.getElementById('mobileMenu').classList.toggle('open')">✕ Close</button>
+  <button class="mobile-close">Close</button>
   <a href="index.html">Home</a>
-  <a href="stories.html">Stories</a>
+  <a href="stories.html" aria-current="page">Stories</a>
   <a href="photos.html">Photos</a>
+  <a href="ntbd.html">The Serial</a>
   <a href="index.html#about">About</a>
   <a href="index.html#contact">Contact</a>
-  <a href="ntbd.html">The Serial</a>
   <a href="UI.html">Get Involved</a>
 </div>
 
+<main class="stage">
 <div class="reader-header">
   <div class="container">
     <div class="reader-meta">
@@ -56,8 +56,7 @@
 </div>
 
 <div class="reader-image">
-  <img src="WarRoom.jpg" alt="War Room — Dr. Strangelove"
-    onerror="this.parentElement.innerHTML='<div class=&quot;reader-image-placeholder&quot;><span>WarRoom.jpg</span></div>'" />
+  <img src="WarRoom.jpg" alt="War Room — Dr. Strangelove" />
 </div>
 
 <div class="reader-body">
@@ -306,26 +305,27 @@
   </div>
 </div>
 
-<div class="reader-nav container-wide">
+<div class="reader-nav">
   <a class="btn-text dim" href="stories.html">← All stories</a>
   <a class="btn-text dim" href="braided.html">Next story →</a>
 </div>
 
+</main>
+
 <footer>
-  <div class="footer-inner" style="max-width:1080px;margin:0 auto;">
-    <div class="site-name">fgd135</div>
-    <p class="footer-motto">Words from somewhere worth going.</p>
-    <div class="footer-links">
-      <a href="index.html">Home</a>
-      <a href="stories.html">Stories</a>
-      <a href="photos.html">Photos</a>
-      <a href="index.html#about">About</a>
-      <a href="index.html#contact">Contact</a>
-    </div>
-    <div class="footer-copy">© 2026 fgd135. All rights reserved.</div>
+  <div class="site-name">fgd135</div>
+  <p class="footer-motto">Words from somewhere worth going.</p>
+  <div class="footer-links">
+    <a href="index.html">Home</a>
+    <a href="stories.html">Stories</a>
+    <a href="photos.html">Photos</a>
+    <a href="index.html#about">About</a>
+    <a href="index.html#contact">Contact</a>
   </div>
+  <div class="footer-copy">© 2026 fgd135. All rights reserved.</div>
 </footer>
 
 <script src="signal-strip.js"></script>
+<script src="site.js"></script>
 </body>
 </html>

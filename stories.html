@@ -6,199 +6,119 @@
   <title>Stories — fgd135</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=Bebas+Neue&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&family=Newsreader:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
   <link rel="icon" href="favicon.svg" type="image/svg+xml" />
-  <style>
-    /* ── Stories hero ── */
-    .stories-hero {
-      position: relative;
-      height: 50vh;
-      min-height: 320px;
-      overflow: hidden;
-      display: flex;
-      align-items: flex-end;
-      border-bottom: 1px solid var(--rule);
-    }
-    .stories-hero-img {
-      position: absolute;
-      inset: 0;
-      background: url('image_stories_main.jpg') center / cover no-repeat;
-    }
-    .stories-hero-vignette {
-      position: absolute;
-      inset: 0;
-      background: linear-gradient(
-        to bottom,
-        rgba(17,16,23,0.10) 0%,
-        rgba(17,16,23,0.60) 50%,
-        rgba(17,16,23,0.96) 100%
-      );
-    }
-    .stories-hero-content {
-      position: relative;
-      z-index: 10;
-      padding: 0 2rem 3rem;
-      width: 100%;
-      max-width: 1080px;
-      margin: 0 auto;
-      display: flex;
-      align-items: flex-end;
-      justify-content: space-between;
-      gap: 2rem;
-    }
-    .stories-hero-byline .label {
-      display: block;
-      margin-bottom: 0.5rem;
-    }
-    .stories-hero-name {
-      font-family: 'Bebas Neue', var(--font-serif);
-      font-size: clamp(1.6rem, 3vw, 2.4rem);
-      color: var(--ink);
-      letter-spacing: 0.04em;
-      line-height: 1;
-    }
-    .stories-hero-tagline {
-      font-family: var(--font-serif);
-      font-style: italic;
-      font-size: clamp(1.4rem, 3.2vw, 2.6rem);
-      color: var(--ink);
-      line-height: 1.2;
-      text-align: right;
-      margin: 0;
-      max-width: 520px;
-    }
-    @media (max-width: 620px) {
-      .stories-hero-content { flex-direction: column; align-items: flex-start; gap: 1.2rem; }
-      .stories-hero-tagline { text-align: left; }
-    }
-  </style>
 </head>
 <body>
 
-<nav>
+<nav class="site-nav" aria-label="Main">
   <div class="nav-inner">
-    <a class="nav-logo" href="index.html">fgd135</a>
     <ul class="nav-links">
-      <li><a href="index.html">Home</a></li>
-      <li><a href="stories.html" class="active">Stories</a></li>
+      <li><a href="stories.html" aria-current="page">Stories</a></li>
       <li><a href="photos.html">Photos</a></li>
+      <li><a href="ntbd.html">The Serial</a></li>
+    </ul>
+    <a class="nav-logo" id="navLogo" href="index.html">FGD135</a>
+    <ul class="nav-links">
       <li><a href="index.html#about">About</a></li>
       <li><a href="index.html#contact">Contact</a></li>
-      <li><a href="ntbd.html">The Serial</a></li>
       <li><a href="UI.html">Get Involved</a></li>
     </ul>
-    <button class="nav-burger" onclick="document.getElementById('mobileMenu').classList.toggle('open')" aria-label="Menu">
-      <span></span><span></span><span></span>
-    </button>
+    <button class="nav-burger" aria-expanded="false" aria-controls="mobileMenu">Menu</button>
   </div>
 </nav>
 
 
 <div class="mobile-menu" id="mobileMenu">
-  <button class="mobile-close" onclick="document.getElementById('mobileMenu').classList.toggle('open')">✕ Close</button>
+  <button class="mobile-close">Close</button>
   <a href="index.html">Home</a>
-  <a href="stories.html">Stories</a>
+  <a href="stories.html" aria-current="page">Stories</a>
   <a href="photos.html">Photos</a>
+  <a href="ntbd.html">The Serial</a>
   <a href="index.html#about">About</a>
   <a href="index.html#contact">Contact</a>
-  <a href="ntbd.html">The Serial</a>
   <a href="UI.html">Get Involved</a>
 </div>
 
-<!-- ─── HERO ─────────────────────────────────────────────── -->
-<div class="stories-hero">
-  <div class="stories-hero-img"></div>
-  <div class="stories-hero-vignette"></div>
-  <div class="stories-hero-content">
-    <div class="stories-hero-byline">
-      <span class="label">Writing by</span>
-      <div class="stories-hero-name">Matt Biggins</div>
-    </div>
-    <p class="stories-hero-tagline">Words from somewhere<br>worth going.</p>
+<header class="hero short">
+  <div class="hero-plate">
+    <span class="eyebrow">Writing by Matt Biggins</span>
+    <h1>Stories</h1>
+    <p class="lead">Words from somewhere worth going.</p>
   </div>
-</div>
+</header>
 
-<!-- ─── STORY LIST ─────────────────────────────────────────── -->
-<section class="story-list-section">
-  <div class="container-wide">
-
-    <div class="section-header">
-      <span class="section-title">Fiction</span>
-    </div>
-    <div class="story-row" onclick="window.location='badday.html'">
-      <span class="story-num">01</span>
-      <div class="story-row-title">A Bad Day?<small>Fiction · 2025</small></div>
-      <span class="story-row-date">2025</span>
-    </div>
-    <div class="story-row" onclick="window.location='truth.html'">
-      <span class="story-num">02</span>
-      <div class="story-row-title">Truth to Power<small>Fiction · 2024</small></div>
-      <span class="story-row-date">2024</span>
-    </div>
-
-    <div class="section-header" style="margin-top:3rem;">
-      <span class="section-title">Nonfiction</span>
-    </div>
-    <div class="story-row" onclick="window.location='braided.html'">
-      <span class="story-num">01</span>
-      <div class="story-row-title">Three Strands<small>Nonfiction · 2024</small></div>
-      <span class="story-row-date">2024</span>
-    </div>
-    <div class="story-row" onclick="window.location='rabbit.html'">
-      <span class="story-num">02</span>
-      <div class="story-row-title">My Journey Through the Rabbit Hole<small>Nonfiction · 2024</small></div>
-      <span class="story-row-date">2024</span>
-    </div>
-
-    <div class="section-header" style="margin-top:3rem;">
-      <span class="section-title">Essay / Satire</span>
-    </div>
-    <div class="story-row" onclick="window.location='ai-sentience.html'">
-      <span class="story-num">01</span>
-      <div class="story-row-title">Is AI sentient, or are we imagining it?<small>Essay · 2026</small></div>
-      <span class="story-row-date">2026</span>
-    </div>
-    <div class="story-row" onclick="window.location='orange.html'">
-      <span class="story-num">02</span>
-      <div class="story-row-title">The Orange Man and the End of America<small>Essay · 2024</small></div>
-      <span class="story-row-date">2024</span>
-    </div>
-    <div class="story-row" onclick="window.location='voter.html'">
-      <span class="story-num">03</span>
-      <div class="story-row-title">2024 "Completely Objective" Voter Survey<small>Satire · 2024</small></div>
-      <span class="story-row-date">2024</span>
-    </div>
-    <div class="story-row" onclick="window.location='UI.html'">
-      <span class="story-num">04</span>
-      <div class="story-row-title">The Independent Alliance<small>Satire · 2026</small></div>
-      <span class="story-row-date">2026</span>
-    </div>
-
-  </div>
-</section>
+<main class="stage">
+  <section class="plate">
+    <h2 class="section-title">Fiction</h2>
+      <a class="story-row" href="badday.html">
+        <span class="story-num">01</span>
+        <span class="story-row-title">A Bad Day?</span>
+        <span class="story-cat">Fiction</span>
+        <span class="story-row-date">2025</span>
+      </a>
+      <a class="story-row last" href="truth.html">
+        <span class="story-num">02</span>
+        <span class="story-row-title">Truth to Power</span>
+        <span class="story-cat">Fiction</span>
+        <span class="story-row-date">2024</span>
+      </a>
+    <h2 class="section-title">Nonfiction</h2>
+      <a class="story-row" href="braided.html">
+        <span class="story-num">01</span>
+        <span class="story-row-title">Three Strands</span>
+        <span class="story-cat">Nonfiction</span>
+        <span class="story-row-date">2024</span>
+      </a>
+      <a class="story-row last" href="rabbit.html">
+        <span class="story-num">02</span>
+        <span class="story-row-title">My Journey Through the Rabbit Hole</span>
+        <span class="story-cat">Nonfiction</span>
+        <span class="story-row-date">2024</span>
+      </a>
+    <h2 class="section-title">Essay / Satire</h2>
+      <a class="story-row" href="ai-sentience.html">
+        <span class="story-num">01</span>
+        <span class="story-row-title">Is AI sentient, or are we imagining it?</span>
+        <span class="story-cat">Essay</span>
+        <span class="story-row-date">2026</span>
+      </a>
+      <a class="story-row" href="orange.html">
+        <span class="story-num">02</span>
+        <span class="story-row-title">The Orange Man and the End of America</span>
+        <span class="story-cat">Essay</span>
+        <span class="story-row-date">2024</span>
+      </a>
+      <a class="story-row" href="voter.html">
+        <span class="story-num">03</span>
+        <span class="story-row-title">2024 "Completely Objective" Voter Survey</span>
+        <span class="story-cat">Satire</span>
+        <span class="story-row-date">2024</span>
+      </a>
+      <a class="story-row last" href="UI.html">
+        <span class="story-num">04</span>
+        <span class="story-row-title">The Independent Alliance</span>
+        <span class="story-cat">Satire</span>
+        <span class="story-row-date">2026</span>
+      </a>
+  </section>
+</main>
 
 <footer>
-  <div class="footer-inner" style="max-width:1080px;margin:0 auto;">
-    <div class="site-name">fgd135</div>
-
-    <a href="https://youtu.be/MB21sEtIAc0?si=nMt7iDcrLc7tPHXl" target="_blank" rel="noopener"
-       style="display:inline-block;font-family:'Courier Prime',monospace;font-size:0.65rem;
-              letter-spacing:0.18em;color:var(--crimson);text-transform:uppercase;
-              text-decoration:none;margin-bottom:1.4rem;transition:color 0.2s,letter-spacing 0.2s;"
-       onmouseover="this.style.letterSpacing='0.26em'"
-       onmouseout="this.style.letterSpacing='0.18em'">◈ transmission</a>
-
-    <div class="footer-links">
-      <a href="index.html">Home</a>
-      <a href="stories.html">Stories</a>
-      <a href="photos.html">Photos</a>
-      <a href="index.html#about">About</a>
-      <a href="index.html#contact">Contact</a>
-    </div>
-    <div class="footer-copy">© 2026 fgd135. All rights reserved.</div>
+  <div class="site-name">fgd135</div>
+  <p class="footer-motto">Words from somewhere worth going.</p>
+  <div class="footer-links">
+    <a href="index.html">Home</a>
+    <a href="stories.html">Stories</a>
+    <a href="photos.html">Photos</a>
+    <a href="index.html#about">About</a>
+    <a href="index.html#contact">Contact</a>
+    <a href="https://youtu.be/MB21sEtIAc0?si=nMt7iDcrLc7tPHXl" target="_blank" rel="noopener">◈ transmission</a>
   </div>
+  <div class="footer-copy">© 2026 fgd135. All rights reserved.</div>
 </footer>
 
+<script src="site.js"></script>
 </body>
 </html>

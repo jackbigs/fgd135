@@ -11,126 +11,50 @@
   <link rel="icon" href="favicon.svg" type="image/svg+xml" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&family=Courier+Prime:ital,wght@0,400;1,400&family=Bebas+Neue&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&family=Newsreader:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 
-  <style>
-    /* ── Serial reading styles ────────────────────────── */
-    .page { display: block !important; }
-
-    .serial-header {
-      padding: 2.8rem 1.5rem 2rem;
-      text-align: center;
-      border-bottom: 1px solid var(--rule, #1e2030);
-    }
-    .serial-story-link {
-      font-family: 'Bebas Neue', sans-serif;
-      font-size: clamp(1.5rem, 3.5vw, 2.2rem);
-      letter-spacing: 0.1em;
-      color: var(--ink, #d4cec6);
-      text-decoration: none;
-      display: block;
-    }
-    .serial-story-link:hover { color: var(--crimson, #b30505); }
-    .serial-part-label {
-      display: block;
-      font-family: 'Courier Prime', monospace;
-      font-size: 0.72rem;
-      letter-spacing: 0.14em;
-      text-transform: uppercase;
-      color: var(--ink-muted, #6a6a7a);
-      margin-top: 0.4rem;
-    }
-
-    /* ── Reading column ───────────────────────────────── */
-    .serial-body {
-      max-width: 660px;
-      margin: 0 auto;
-      padding: 3rem 1.5rem 4rem;
-    }
-
-    .serial-body p.para {
-      font-family: 'Cormorant Garamond', serif;
-      font-size: clamp(1.05rem, 2vw, 1.2rem);
-      line-height: 1.85;
-      color: var(--ink, #d4cec6);
-      margin: 0;
-      text-indent: 1.8em;
-    }
-    .serial-body p.para.no-indent {
-      text-indent: 0;
-    }
-
-    /* Scene break */
-    .serial-body .scene-break {
-      text-align: center;
-      color: var(--ink-muted, #6a6a7a);
-      font-size: 0.95rem;
-      letter-spacing: 0.4em;
-      margin: 2.4rem 0;
-      user-select: none;
-    }
-
-    /* ── Prev / Next nav ──────────────────────────────── */
-    .serial-nav {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      padding: 1.4rem 0;
-      border-top: 1px solid var(--rule, #1e2030);
-      font-family: 'Courier Prime', monospace;
-      font-size: 0.78rem;
-      letter-spacing: 0.07em;
-    }
-    .serial-nav a {
-      color: var(--ink-muted, #6a6a7a);
-      text-decoration: none;
-      transition: color 0.18s;
-    }
-    .serial-nav a:hover { color: var(--crimson, #b30505); }
-    .serial-nav .disabled { color: var(--ink-muted, #6a6a7a); opacity: 0.3; }
-  </style>
 
 </head>
 <body>
 
-<nav>
+<nav class="site-nav" aria-label="Main">
   <div class="nav-inner">
-    <a class="nav-logo" href="index.html">fgd135</a>
     <ul class="nav-links">
-      <li><a href="index.html">Home</a></li>
-      <li><a href="stories.html" class="active">Stories</a></li>
+      <li><a href="stories.html">Stories</a></li>
       <li><a href="photos.html">Photos</a></li>
+      <li><a href="ntbd.html" aria-current="page">The Serial</a></li>
+    </ul>
+    <a class="nav-logo" id="navLogo" href="index.html">FGD135</a>
+    <ul class="nav-links">
       <li><a href="index.html#about">About</a></li>
       <li><a href="index.html#contact">Contact</a></li>
-      <li><a href="ntbd.html" class="active">The Serial</a></li>
       <li><a href="UI.html">Get Involved</a></li>
     </ul>
-    <button class="nav-burger" onclick="document.getElementById('mobileMenu').classList.toggle('open')" aria-label="Menu">
-      <span></span><span></span><span></span>
-    </button>
+    <button class="nav-burger" aria-expanded="false" aria-controls="mobileMenu">Menu</button>
   </div>
 </nav>
 
 <div class="mobile-menu" id="mobileMenu">
-  <button class="mobile-close" onclick="document.getElementById('mobileMenu').classList.remove('open')">✕ Close</button>
+  <button class="mobile-close">Close</button>
   <a href="index.html">Home</a>
   <a href="stories.html">Stories</a>
   <a href="photos.html">Photos</a>
+  <a href="ntbd.html" aria-current="page">The Serial</a>
   <a href="index.html#about">About</a>
   <a href="index.html#contact">Contact</a>
-  <a href="ntbd.html">The Serial</a>
   <a href="UI.html">Get Involved</a>
 </div>
 
-<div class="page">
+<main class="stage">
 
-  <div class="serial-header">
-    <a class="serial-story-link" href="ntbd.html">Needs to be Done</a>
-    <span class="serial-part-label">Part 1 &middot; By Matt Biggins</span>
+  <div class="reader-header">
+    <div class="reader-meta"><a class="label cr" href="ntbd.html">Serial fiction</a></div>
+    <h1 class="reader-title"><a href="ntbd.html">Needs to be Done</a></h1>
+    <span class="reader-byline">Part 1 · By Matt Biggins</span>
   </div>
 
-  <main class="serial-body">
+  <div class="plate"><div class="serial-text">
 
     <nav class="serial-nav" aria-label="Story navigation">
       <span class="disabled">&larr; Previous</span>
@@ -171,24 +95,23 @@
       <span class="disabled continuing">Continuing&hellip;</span>
     </nav>
 
-  </main>
+  </div></div>
 
-</div>
+</main>
 
 <footer>
-  <div class="footer-inner" style="max-width:1080px;margin:0 auto;">
-    <div class="site-name">fgd135</div>
-    <p class="footer-motto">Words from somewhere worth going.</p>
-    <div class="footer-links">
-      <a href="index.html">Home</a>
-      <a href="stories.html">Stories</a>
-      <a href="photos.html">Photos</a>
-      <a href="index.html#about">About</a>
-      <a href="index.html#contact">Contact</a>
-    </div>
-    <div class="footer-copy">&copy; 2026 fgd135. All rights reserved.</div>
+  <div class="site-name">fgd135</div>
+  <p class="footer-motto">Words from somewhere worth going.</p>
+  <div class="footer-links">
+    <a href="index.html">Home</a>
+    <a href="stories.html">Stories</a>
+    <a href="photos.html">Photos</a>
+    <a href="index.html#about">About</a>
+    <a href="index.html#contact">Contact</a>
   </div>
+  <div class="footer-copy">© 2026 fgd135. All rights reserved.</div>
 </footer>
 
+<script src="site.js"></script>
 </body>
 </html>
