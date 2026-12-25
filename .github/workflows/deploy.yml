@@ -25,6 +25,11 @@ jobs:
           try:
               f.login(os.environ["U"], os.environ["P"])
           except ftplib.error_perm as e:
+              u, p = os.environ["U"], os.environ["P"]
+              print("Username includes a domain:", "@" in u)
+              print("Username has stray spaces:", u != u.strip())
+              print("Password is empty:", not p)
+              print("Password has stray spaces:", p != p.strip())
               sys.exit("Login refused: " + str(e)[:3])
           try:
               f.cwd("/public_html")
